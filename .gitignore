@@ -1,0 +1,8 @@
+# Tables, figures and caches written by the scripts
+results/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Local environment and data
+.venv/
+*.nwb

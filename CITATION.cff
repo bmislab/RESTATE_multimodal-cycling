@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the data descriptor and the dataset."
+type: software
+title: "Multimodal cycling dataset: code"
+abstract: >-
+  Python package to read a dataset of synchronised EEG, electrospinography, high-density EMG, skin
+  conductance and photoplethysmography recorded during cycling, and the scripts of its technical validation.
+license: MIT
+repository-code: "https://github.com/bmislab/RESTATE_multimodal-cycling"
+authors:
+  - given-names: Nikolay P.
+    family-names: Petkov
+    email: npetkov@umh.es
+    orcid: "https://orcid.org/0009-0007-0106-5657"
+    affiliation: "Miguel Hernandez University of Elche"
+  - given-names: Lucas
+    family-names: Sebastián-Peris
+    affiliation: "Miguel Hernandez University of Elche"
+  - given-names: Desirée I.
+    family-names: Gracia
+    orcid: "https://orcid.org/0000-0002-8855-1151"
+    affiliation: "Miguel Hernandez University of Elche"
+  - given-names: Eduardo
+    family-names: Iáñez
+    orcid: "https://orcid.org/0000-0001-8057-5952"
+    affiliation: "Miguel Hernandez University of Elche"
+  - given-names: José M.
+    family-names: Azorín
+    orcid: "https://orcid.org/0000-0001-5548-9657"
+    affiliation: "Miguel Hernandez University of Elche"
+  - given-names: Mario
+    family-names: Ortiz
+    orcid: "https://orcid.org/0000-0002-4269-1554"
+    affiliation: "Miguel Hernandez University of Elche"
+keywords:
+  - EEG
+  - electrospinography
+  - high-density EMG
+  - electrodermal activity
+  - photoplethysmography
+  - synchronisation
+  - NWB
+references:
+  - type: dataset
+    title: "Synchronised EEG, electrospinography, high-density EMG, skin conductance and photoplethysmography in cycling"
+    authors:
+      - given-names: Nikolay P.
+        family-names: Petkov
+      - given-names: Lucas
+        family-names: Sebastián-Peris
+      - given-names: Desirée I.
+        family-names: Gracia
+      - given-names: Eduardo
+        family-names: Iáñez
+      - given-names: José M.
+        family-names: Azorín
+      - given-names: Mario
+        family-names: Ortiz
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.25167896
+    year: 2026

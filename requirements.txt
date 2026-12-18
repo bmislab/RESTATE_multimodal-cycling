@@ -1,0 +1,11 @@
+h5py==3.16.0
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+neurokit2==0.2.13
+mne==1.13.2
+pyprep==0.10.0
+matplotlib==3.10.9
+fooof==1.1.1
+mne-bids==0.21.0
+pybv==0.8.1
